@@ -16,7 +16,7 @@ Nie wymagaj wszystkich dokumentów przy drobnej zmianie. Respektuj aktualny `AGE
 | `ARCHITECTURE.md` | Komponenty, dane, integracje i konfiguracja |
 | `DECISIONS.md` | Istotne decyzje techniczne z uzasadnieniem |
 
-W istniejącym repo zachowaj odpowiedniki. Produktowe `docs/DECISIONS.md` i techniczny `DECISIONS.md` łącz odsyłaczami zamiast kopiować całe decyzje. Nie zmieniaj istniejących ID bez potrzeby.
+W istniejącym repo zachowaj odpowiedniki. Produktowe decyzje w sekcji `docs/00_PROJECT_MANAGER.md` i techniczny `DECISIONS.md` łącz odsyłaczami zamiast kopiować całe decyzje. Jeśli starszy projekt ma odrębny rejestr produktu, respektuj jego mapę do uzgodnionej konsolidacji. Nie zmieniaj istniejących ID bez potrzeby. Dokumenty wykonawcy nie są dodatkowymi plikami PM.
 
 ## Pozostaw samodzielność wykonawcy
 

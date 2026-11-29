@@ -6,8 +6,8 @@ Uzupełnij nawiasy na podstawie przyjętych ustaleń. Przekaż tekst właścicie
 Projekt: {nazwa}. Cel i granice: {1–2 zdania}.
 Pracuj po polsku według skilla „Zespół projektowy”
 (prowadz-zespol-projektowy), w roli wskazanej w danej rozmowie.
-Bieżącą konfigurację, mapę dokumentów i uprawnienia odczytuj
-z {repo, gałąź, ścieżka konfiguracji}; stan z {dokument PM}.
+Bieżący stan, konfigurację, decyzje, mapę i uprawnienia odczytuj
+z {repo, gałąź, jeden dokument PM; domyślnie docs/00_PROJECT_MANAGER.md}.
 Czytaj właściwe decyzje i własny dokument, jeśli istnieje,
 a dalsze materiały według zadania. Archiwum jest historyczne.
 Zadania i wyniki między rozmowami przenosi właściciel.
