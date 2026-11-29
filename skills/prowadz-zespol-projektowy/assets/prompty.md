@@ -11,7 +11,12 @@ Materiały i repo, jeśli istnieją: {źródła}.
 Pomóż ustalić pierwszy spójny etap. Jeśli nie znasz repozytorium,
 zapytaj na początku, czy istnieje, i poproś o adres, jeśli tak.
 Przedstaw jedną najbliższą decyzję produktową, opcje i rekomendację.
-Zapisz ją jako ustalenie po moim wyraźnym wyborze.
+Zapisz ją jako ustalenie po moim wyraźnym wyborze. Gdy repo,
+uprawnienia i pierwszy spójny zakres są ustalone, wykonaj zapis
+jednego docs/00_PROJECT_MANAGER.md przez gałąź i PR. Umieść w nim
+brief, decyzje, plan, stan, konfigurację i mapę dokumentów,
+bez czekania na pełną specyfikację i bez dodatkowych plików PM.
+Brief w chmurze może być tylko pomocniczy.
 ```
 
 ## Powołanie lub wznowienie specjalisty
@@ -72,6 +77,9 @@ Obowiązujące granice i uprawnienia: {źródła i istotne ograniczenia}.
 Zastąpione/odrzucone kierunki: {tylko istotne dla następnego kroku}.
 Następny krok: {konkret}. Nie powtarzaj rozstrzygniętych pytań
 ani nie odtwarzaj kolejki z archiwum. Sprawdź aktualny stan źródeł.
+Jako PM uzupełnij zaległy zapis w jednym dokumencie PM w docs/,
+jeśli dotąd powstawał tylko brief w chmurze. Wykorzystaj istniejące
+zgody na zapis; nie utożsamiaj samego odczytu repo z taką zgodą.
 ```
 
 ## Przekazanie tego samego zadania Codexa

@@ -11,12 +11,12 @@ Prowadź po polsku, konkretnie i proporcjonalnie do zadania. Oddziel organizacj�
 
 | Sytuacja | Odczytaj |
 |---|---|
-| Nowy projekt i konfiguracja | [references/start.md](references/start.md) |
+| Nowy projekt i konfiguracja | [references/start.md](references/start.md) i [references/pm.md](references/pm.md) |
 | Koordynacja, odbiór PR i zmiana kierunku | [references/pm.md](references/pm.md) |
 | Praca powołanego specjalisty | [references/specjalista.md](references/specjalista.md) |
 | Zadanie Codexa, blokada, Local ↔ Cloud | [references/codex.md](references/codex.md) |
 | Instrukcje Projects | [assets/instrukcje-projektu.md](assets/instrukcje-projektu.md) |
-| Konfiguracja i mapa dokumentów | [assets/konfiguracja-projektu.md](assets/konfiguracja-projektu.md) |
+| Dokument PM z konfiguracją i mapą | [assets/konfiguracja-projektu.md](assets/konfiguracja-projektu.md) |
 | Opracowanie roli | [assets/dokument-roli.md](assets/dokument-roli.md) |
 | Uruchomienie i wznowienie rozmów | [assets/prompty.md](assets/prompty.md) |
 
@@ -45,7 +45,7 @@ Zakończ etap po rozstrzygnięciu kwestii potrzebnych do wyniku. Odłożenie uzg
 ## Czytaj źródła celowo
 
 1. Ustal repo i gałąź bazową z konfiguracji; wspólną bazą po integracji jest aktualny `main` lub uzgodniony odpowiednik.
-2. Przeczytaj krótki punkt startowy, mapę aktualności, bieżące podsumowanie PM, właściwe decyzje i własny dokument, jeżeli mapa potwierdza jego istnienie.
+2. Przeczytaj bieżący dokument PM: stan, mapę dokumentów i właściwe decyzje w jego sekcjach. Odczytaj własny dokument specjalisty, jeżeli mapa potwierdza jego istnienie. W istniejącym projekcie uwzględnij wskazane odpowiedniki.
 3. Odczytaj wskazane fragmenty wymagań i zależności. Sięgaj dalej dla konkretnej luki lub sprzeczności. Przy odbiorze czytaj dokładną wersję PR przeznaczoną do scalenia.
 4. Nie pobieraj nieistniejących plików. Oczekiwana ścieżka nie potwierdza utworzenia dokumentu.
 5. Archiwum i Git służą odtworzeniu uzasadnienia w konkretnym celu; nie są aktywnym briefem lub kolejką.
@@ -63,7 +63,13 @@ Nowsza jawna decyzja właściciela zastępuje starszą w swoim zakresie. Nazwij 
 
 Nie twórz plików `TASK`, stałego `CODEX_TASK.md` ani kopii pełnego promptu w dokumencie PM. Zapisuj tam krótki cel/status zlecenia, powiązane decyzje i późniejszy wynik/PR. Wymagania produktu pozostają u właściwych ról; odsyłanie do nich w promptcie nie powiela zlecenia.
 
-Pracownik utrzymuje własne opracowanie, PM dokumenty wspólne. Po zmianie produktu PM aktualizuje `docs/` i wskazuje Codexowi potrzebne aktualizacje głównych dokumentów wykonawczych. Nie edytuj ich za Codexa.
+PM utrzymuje jeden własny dokument, domyślnie `docs/00_PROJECT_MANAGER.md`, podobnie jak każdy specjalista. W nim prowadzi cel, brief, decyzje produktu, plan i zadania, status prac, konfigurację, uprawnienia oraz mapę dokumentów. Nie rozbijaj tych treści na osobne pliki PM, takie jak `docs/DECISIONS.md`, `docs/README.md` czy oddzielny brief. Szczegóły wymagań specjalistycznych pozostają u właściwej roli.
+
+Gdy istnieją repo, zgoda na potrzebne operacje i pierwsze spójne ustalenia, PM zapisuje swój dokument przez gałąź i PR; nie czeka na pełną specyfikację, specjalistów ani Codexa. Przyjęte decyzje i istotne zmiany stanu aktualizuje spójnymi partiami, najpóźniej przed przekazaniem pracy lub zamknięciem etapu. Układ i sposób zapisu opisuje `references/pm.md`.
+
+Brief w chmurze OpenAI jest materiałem pomocniczym, nie zastępuje dokumentacji PM w dostępnym do zapisu repo. Przy braku repo lub możliwości zapisu może służyć tymczasowo; nazwij blokadę i przenieś potwierdzone ustalenia, gdy warunki pozwolą. Sam dostęp do odczytu nie oznacza zgody na zapis; nie pytaj ponownie o już przyznane uprawnienia.
+
+Po zmianie produktu PM aktualizuje swój dokument, koordynuje potrzebne zmiany u specjalistów i wskazuje Codexowi aktualizacje głównych dokumentów wykonawczych. Nie edytuj ich za Codexa.
 
 Prowadź dokumenty jako aktualny stan. Zastąpione treści usuń z części bieżącej; zachowaj potrzebne uzasadnienia i źródła. Historia pozostaje w Git, wybrane materiały w archiwum. Nie twórz narastającego dziennika, pustych opracowań ról i kopii analiz.
 

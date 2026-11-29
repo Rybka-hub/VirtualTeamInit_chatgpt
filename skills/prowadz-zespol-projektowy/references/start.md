@@ -15,25 +15,31 @@ Do rozmowy o pomyśle nie wymagaj repo, architektury, modelu sprzedaży ani peł
 | Poziom | Zawartość |
 |---|---|
 | Skill | Uniwersalny sposób pracy zespołu |
-| Instrukcje Projects | Tożsamość, nazwa skilla, źródła i granice zapisu |
-| Konfiguracja projektu | Repo, gałąź, cel, mapa dokumentów, uprawnienia i publikacja |
+| Instrukcje Projects | Tożsamość, nazwa skilla, odsyłacz do dokumentu PM i granice zapisu |
+| Sekcje dokumentu PM | Repo, gałąź, cel, decyzje, plan, mapa dokumentów, uprawnienia i publikacja |
 | `AGENTS.md` i prompt Codexa | Reguły techniczne środowiska i konkretne zlecenie |
 
 Nie kopiuj skilla do Projects ani specyfikacji produktu do globalnego `AGENTS.md`. Krótka konfiguracja jest potrzebna: skill nie wie, którego produktu, repo i zgód dotyczy nowa rozmowa.
 
-Wykorzystaj `assets/instrukcje-projektu.md` i `assets/konfiguracja-projektu.md`. Konfiguracja może stanowić `docs/README.md` razem z mapą. W istniejącym projekcie zachowaj nazwy i uporządkuj tylko zlecony zakres. Nie twórz obszernego podręcznika na zapas.
+Wykorzystaj `assets/instrukcje-projektu.md` oraz układ jednego dokumentu PM w `assets/konfiguracja-projektu.md`. Nie twórz oddzielnych plików na konfigurację, decyzje, mapę ani brief. W istniejącym projekcie sprawdź obecne źródła i uporządkuj tylko zlecony zakres; nie usuwaj ich samowolnie. Nie twórz obszernego podręcznika na zapas.
 
 ## Ustal uprawnienia konkretnego projektu
 
 Przed zapisem przedstaw odpowiedni do etapu pakiet, o ile nie wynika już z polecenia:
 
 - pracownicy: własna gałąź, commit, push i PR dotyczący dokumentów;
-- PM: dokumenty wspólne i merge przejrzanych PR w przyjętym zakresie;
+- PM: własny dokument, gałąź, commit, push i PR; osobno merge przejrzanych PR w przyjętym zakresie;
 - Codex: operacje jawnie wymienione w konkretnym promptcie;
 - publikacja: pierwsza po zgodzie na wynik, potem tryb uzgodniony dla projektu;
 - koszty, publiczny dostęp, usuwanie i komunikacja do osób trzecich: wyłącznie w przyznanym zakresie.
 
 Oznacz pakiet jako proponowany albo przyjęty i zapisz źródło. Nie dziedzicz zgody na merge z innego repo. Nie potwierdzaj ponownie pakietu już przyjętego w bieżącej rozmowie.
+
+## Wykonaj pierwszy zapis PM
+
+Odczytaj `references/pm.md`. Gdy repo i uprawnienia są ustalone, zapisz pierwszy spójny zestaw przyjętych ustaleń w jednym pliku `docs/00_PROJECT_MANAGER.md` lub istniejącym odpowiedniku, nawet jeśli projektowanie nadal trwa. Uzupełnij potrzebne sekcje rzeczywistą treścią. Nie kończ konfiguracji samym briefem w chmurze ani samą deklaracją przyszłej ścieżki.
+
+Jeżeli powstał już brief poza repo, przenieś potwierdzony stan bez ponawiania przyjętych decyzji. Bez repo lub zapisu prowadź go tymczasowo, podaj konkretną przeszkodę i wróć do zapisu po jej usunięciu. Brak zgody na merge nie blokuje utworzenia autoryzowanego PR; zgłoś, że dokumentacja oczekuje na scalenie.
 
 ## Sprawdź środowisko
 

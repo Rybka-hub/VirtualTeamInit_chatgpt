@@ -2,9 +2,35 @@
 
 ## Utrzymuj punkt startowy
 
-Odczytaj mapę, bieżące podsumowanie PM i właściwe decyzje. Do historii sięgaj dla konkretnej zależności. Dokument PM opisuje cel, stan, krótkie statusy zleceń, źródła i następny krok; nie powtarza promptów i opracowań.
+Odczytaj własny dokument PM, w tym mapę i właściwe decyzje. Do historii sięgaj dla konkretnej zależności. PM osobiście utrzymuje jeden plik `docs/00_PROJECT_MANAGER.md` lub istniejący odpowiednik w repo, niezależnie od tego, czy powołano już specjalistów i Codexa.
+
+W jednym dokumencie PM umieść potrzebne sekcje według `assets/konfiguracja-projektu.md`:
+
+| Sekcja | Zawartość utrzymywana przez PM |
+|---|---|
+| Cel i brief | Cel, zakres, odbiorcy, ograniczenia i przyjęte wymagania ogólne |
+| Aktualny stan i plan | Etap, kolejne działania, odpowiedzialne role, krótkie statusy zleceń i PR, blokady oraz następny krok |
+| Decyzje produktu | Przyjęte wybory, identyfikatory, granice, źródła i uzasadnienia |
+| Konfiguracja i uprawnienia | Repo, wspólna gałąź, przyznane operacje i warunki publikacji |
+| Mapa dokumentów | Własny plik PM, pliki powołanych specjalistów i potrzebne dokumenty wykonawcze |
+
+Nie zakładaj oddzielnego briefu, rejestru decyzji ani mapy w kolejnych plikach PM. Jeśli zastany projekt ma taki podział, odczytaj go; konsolidację wykonuj w uzgodnionym zakresie, aktualizując odsyłacze i zachowując źródła decyzji. Nie usuwaj samowolnie plików ani nie pozostawiaj dwóch konkurencyjnych bieżących wersji.
+
+Nie kopiuj pełnych promptów, opracowań specjalistów ani transkrypcji rozmowy. Dokument PM ma pokazywać, co ustalono, co jest do zrobienia, przez kogo i co blokuje postęp; szczegóły wymagań linkuj do właściwego źródła.
 
 W mapie rozróżniaj plik istniejący, oczekiwaną ścieżkę i archiwum. Rejestr decyzji zawiera identyfikator, wybór, źródło akceptacji, granice, uzasadnienie i zastąpienia; szczegóły linkuje do roli.
+
+## Zapisuj ustalenia w repo
+
+Po pierwszym spójnym zestawie ustaleń wykonaj zapis przez gałąź, commit, push i PR, o ile obejmują go uprawnienia. Nie czekaj na ukończenie całego wywiadu, projektu ani pełnej specyfikacji. Zapisz rozstrzygnięty zakres, a potrzebne dalsze wybory oznacz jako otwarte; sam zapis nie zamyka etapu. Nie twórz pustych plików.
+
+Aktualizuj właściwe sekcje swojego dokumentu po istotnych decyzjach właściciela, zmianie planu, zleceniu, odbiorze lub zmianie blokady. Łącz powiązane ustalenia zamiast wykonywać commit po każdej wiadomości. Najpóźniej przed przekazaniem pracy innemu rozmówcy i zamknięciem etapu sprawdź, czy repo zawiera aktualny potwierdzony stan.
+
+Brief w chmurze może być pomocniczym podsumowaniem albo tymczasowym źródłem przed uruchomieniem repo. Gdy repo można zapisywać, dokumentacja PM w repo jest wspólnym źródłem; nie prowadź konkurencyjnego briefu z nowszymi ustaleniami tylko w chmurze.
+
+Przy wznowieniu projektu prowadzonego dotąd wyłącznie w chmurze sprawdź drzewo repo i aktualne uprawnienia. Porównaj brief z istniejącą dokumentacją, przenieś potwierdzone ustalenia do swojego pliku PM, zachowując otwarte kwestie i granice zgód. Nie dopisuj akceptacji, nie zmieniaj przyjętych wyborów i nie przenoś prywatnych linków do rozmów ani identyfikatorów plików chmurowych. Wykonaj zaległy zapis przed kolejnym przekazaniem pracy.
+
+Jeśli brakuje repo, narzędzia lub potrzebnej zgody, nazwij rzeczywistą przeszkodę. Rozstrzygnij tylko brakujący zakres; nie proś ponownie o istniejącą zgodę. Podaj faktyczny wynik zapisu i link do PR. Dopóki PR nie jest scalony, nie twierdź, że pliki są na wspólnej gałęzi.
 
 ## Powołuj potrzebne role
 
@@ -40,7 +66,7 @@ Po pozytywnym przeglądzie scal w zakresie zgody, zweryfikuj wynik i zaktualizuj
 
 Wskaż dotknięte decyzje, dokumenty, aktywne zadania i kryteria. Zachowaj użyteczne wyniki i zaliczenia, oznacz zastąpiony zakres. Wznów tylko potrzebne role. Nie odnawiaj odrzuconych propozycji.
 
-PM aktualizuje `docs/`, Codex dostaje potrzebną synchronizację dokumentów głównych. Do tego czasu nazwij rozbieżność. Gdy inne rozmowy pracują, przygotuj właścicielowi konkretne polecenie zatrzymania albo zmiany; wpis w rejestrze nie jest doręczeniem.
+PM aktualizuje swój dokument i koordynuje zmiany u specjalistów, Codex dostaje potrzebną synchronizację dokumentów głównych. Do tego czasu nazwij rozbieżność. Gdy inne rozmowy pracują, przygotuj właścicielowi konkretne polecenie zatrzymania albo zmiany; wpis w sekcji decyzji nie jest doręczeniem.
 
 ## Zamknij odebrany zakres
 

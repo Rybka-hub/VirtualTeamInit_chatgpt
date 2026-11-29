@@ -11,7 +11,8 @@ Nazwa w katalogu Skills: **Zespół projektowy**. Identyfikator: `prowadz-zespol
 3. W pierwszej odpowiedzi PM pyta, czy masz repo, jeśli nie wynika ono z briefu lub ustawień projektu. Jeżeli repo istnieje, PM prosi o adres i weryfikuje dostęp przed pracą w nim.
 4. Gdy repo jeszcze nie istnieje, możecie omawiać pomysł bez zapisu. Utworzenie repo i jego widoczność wymagają właściwego polecenia.
 5. PM przedstawia jedną istotną decyzję produktową naraz, z opcjami i rekomendacją. Zapisuje Twój wybór po wyraźnym zatwierdzeniu. W razie potrzeby przygotowuje krótki tekst do ustawień Projects z celem, źródłami, repozytorium i uprawnieniami.
-6. Potrzebne rozmowy specjalistów uruchamiasz gotowymi promptami PM. Zadania wykonawcze wklejasz do Codexa Local albo Cloud po sprawdzeniu dostępu do materiałów.
+6. Po pierwszych spójnych ustaleniach, gdy repo i zgoda na zapis są dostępne, PM tworzy przez gałąź i PR jeden plik `docs/00_PROJECT_MANAGER.md`. W nim utrzymuje brief, decyzje, plan, zadania, status, konfigurację, uprawnienia i mapę dokumentów. Brief w chmurze jest pomocniczy lub tymczasowy.
+7. Potrzebne rozmowy specjalistów uruchamiasz gotowymi promptami PM. Zadania wykonawcze wklejasz do Codexa Local albo Cloud po sprawdzeniu dostępu do materiałów.
 
 ## Zawartość
 
@@ -23,7 +24,8 @@ Nazwa w katalogu Skills: **Zespół projektowy**. Identyfikator: `prowadz-zespol
 ## Reguły
 
 - Zespół i formalności rosną według potrzeby; na start może wystarczyć PM z Codexem.
-- Zespół utrzymuje `docs/`, Codex dokumentację wykonawczą w katalogu głównym oraz potrzebne raporty w `implementation/`.
+- PM utrzymuje jeden plik `docs/00_PROJECT_MANAGER.md`, a każdy specjalista własne opracowanie. Decyzje produktu, konfiguracja i mapa są sekcjami dokumentu PM, bez dodatkowych plików PM.
+- Codex prowadzi dokumentację wykonawczą w katalogu głównym oraz potrzebne raporty w `implementation/`.
 - Pełne zadanie pozostaje w promptcie, bez osobnych plików TASK i kopii w dokumencie PM.
 - PM organizuje niezależne zadania równoległe; nie uruchamia automatycznych podagentów ani komunikacji między rozmowami.
 - Decyzje mają źródło i granice. Merge nie zatwierdza propozycji; jego skutek publikacyjny sprawdza się przed scaleniem.
